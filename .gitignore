@@ -1,0 +1,21 @@
+# Local settings, credentials and deployment files
+.env
+.env.*
+.openai/
+*.tar
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Keep pilot responses and private worksheets off GitHub
+*.json
+*.csv
+private/
+exports/
+worksheets/
+results/
+
+# Generated browser captures at the repo root
+/*-1280.png
+/*-375.png
