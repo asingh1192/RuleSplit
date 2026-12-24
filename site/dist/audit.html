@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuleSplit · Evidence and checks</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:740px;text-align:left;padding-bottom:3rem}p{margin:1em 0}h2{margin-top:1.5em}a{color:#393ac5}h1{font-size:2.5rem}output{display:block;background:white;padding:16px;border-left:5px solid #393ac5;margin-top:1em;white-space:pre-line}li{border:0}
+</style>
+</head>
+<body>
+<main>
+<p><a href="./index.html">Return to RuleSplit</a></p>
+<h1>When does a bad rule look right?</h1>
+<p>Match each of 10 tenths from 0.0 through 0.9 with each of 100 hundredths from 0.00 through 0.99. Count each pair once. The two shortcuts always choose a side, even on a tie.</p>
+<button class="primary" onclick="run()">Run the checks again</button>
+<output id="result" aria-live="polite">Enable JavaScript to run the checks.</output>
+<p>These counts describe a constructed set of decimal pairs. They are neither classroom frequencies nor estimates of learning. The check compares the <a href="rules.js">integer engine</a> with the browser's numeric ordering. Read the <a href="audit.js">check code</a> or the <a href="app.js">activity code</a>.</p>
+<h2>Why build this?</h2>
+<p><a href="https://www2.merga.net.au/documents/RP_Stacey_Steinle_1999.pdf">Stacey and Steinle</a> describe longer-is-larger and shorter-is-larger reasoning patterns. <a href="https://files.eric.ed.gov/fulltext/EJ794018.pdf">Roche</a> discusses the limits of adding zeros mechanically. The <a href="https://ies.ed.gov/ncee/wwc/PracticeGuide/1">IES practice guide</a> informs the link between symbols, diagrams and explanations. This particular activity still needs learner testing.</p>
+<h2>Engineering results and limits</h2>
+<p>In a local headless Edge run, both the 1280 and 375 CSS pixel layouts completed the two rounds and all three transfer questions, including retries after a wrong unit count and reason. These are two scripted paths on one browser engine. Physical phones and screen readers remain untested.</p>
+<h2>Planned learning check</h2>
+<p>At release, zero learners and zero chatbot sessions. With permission, invite six learners and assign three to RuleSplit and three to a five-minute single-prompt chatbot lesson shown by a facilitator. Collect three fresh paper comparisons before, immediately after and one day later. Require a correct explanation with every comparison. Report paired changes, attrition and new counterexamples. Keep responses off the site.</p>
+<p>Guessing and recognition are real risks. Ask learners to make a new example aloud. Before a larger pilot, review the language and diagrams with a teacher and test accessibility. This project makes no mastery decision.</p>
+</main>
+<script src="rules.js"></script>
+<script src="audit.js"></script>
+</body>
+</html>
