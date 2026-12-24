@@ -16,14 +16,15 @@ main{max-width:740px;text-align:left;padding-bottom:3rem}p{margin:1em 0}h2{margi
 <p>Match each of 10 tenths from 0.0 through 0.9 with each of 100 hundredths from 0.00 through 0.99. Count each pair once. The two shortcuts always choose a side, even on a tie.</p>
 <button class="primary" onclick="run()">Run the checks again</button>
 <output id="result" aria-live="polite">Enable JavaScript to run the checks.</output>
-<p>These counts describe a constructed set of decimal pairs. They are neither classroom frequencies nor estimates of learning. The check compares the <a href="rules.js">integer engine</a> with the browser's numeric ordering. Read the <a href="audit.js">check code</a> or the <a href="app.js">activity code</a>.</p>
+<p>These counts describe a constructed set of decimal pairs. They are neither classroom frequencies nor estimates of learning. The check compares the <a href="rules.js">original two-place engine</a> with the browser's numeric ordering. Read the <a href="audit.js">check code</a> or the <a href="lab.js">activity code</a>.</p>
 <h2>Why build this?</h2>
 <p><a href="https://www2.merga.net.au/documents/RP_Stacey_Steinle_1999.pdf">Stacey and Steinle</a> describe longer-is-larger and shorter-is-larger reasoning patterns. <a href="https://files.eric.ed.gov/fulltext/EJ794018.pdf">Roche</a> discusses the limits of adding zeros mechanically. The <a href="https://ies.ed.gov/ncee/wwc/PracticeGuide/1">IES practice guide</a> informs the link between symbols, diagrams and explanations. This particular activity still needs learner testing.</p>
-<h2>Engineering results and limits</h2>
-<p>In a local headless Edge run, both the 1280 and 375 CSS pixel layouts completed the two rounds and all three transfer questions, including retries after a wrong unit count and reason. These are two scripted paths on one browser engine. Physical phones and screen readers remain untested.</p>
-<h2>Planned learning check</h2>
-<p>At release, zero learners and zero chatbot sessions. With permission, invite six learners and assign three to RuleSplit and three to a five-minute single-prompt chatbot lesson shown by a facilitator. Collect three fresh paper comparisons before, immediately after and one day later. Require a correct explanation with every comparison. Report paired changes, attrition and new counterexamples. Keep responses off the site.</p>
-<p>Guessing and recognition are real risks. Ask learners to make a new example aloud. Before a larger pilot, review the language and diagrams with a teacher and test accessibility. This project makes no mastery decision.</p>
+<h2>What this checks</h2>
+<p>The button reruns the original two-place check. The <a href="engine.js">expanded engine</a> also handles thousandths. Local tests compared six rules with independent expectations on 1,232,100 ordered pairs. Each faulty repair failed at least three items out of eight. These engineering checks cannot measure learning.</p>
+<h2>How reliable is Quick Check?</h2>
+<p>For each noise level, 9,000 simulated answer sets used place value, a longer-digit shortcut or a shorter-digit shortcut. We randomly replaced each answer with one of the two alternatives at the stated probability. Mismatches with the generating label were 0 at zero noise, 1,659 at 10% noise and 4,870 at 20%. A mixed label counts as a miss here. Actual learners may combine strategies.</p>
+<h2>Evidence still needed</h2>
+<p>No learner sessions or public worksheets have been evaluated. A planned pilot uses three original forms before, after and a day later, plus an unaided explanation. A separate worksheet study will test how often the four rules agree. The on-screen sample scores are invented examples.</p>
 </main>
 <script src="rules.js"></script>
 <script src="audit.js"></script>
