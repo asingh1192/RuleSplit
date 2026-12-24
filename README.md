@@ -106,3 +106,7 @@ The [summary tool](tools/summarize.js) groups events by learner code, skips labe
 - [Project story](docs/WRITEUP.md), [demo script](docs/VIDEO.md) and [changelog](CHANGELOG.md) cover the design, evidence and development history.
 
 Built for ConstructEd 2026 with HTML, CSS, JavaScript and SVG. OpenAI Codex assisted with research, design, code, testing and writing. The robots follow deterministic rules without runtime AI.
+
+## License
+
+RuleSplit is available under the [MIT License](LICENSE).
