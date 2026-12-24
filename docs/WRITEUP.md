@@ -30,9 +30,9 @@ The [JavaScript engine](https://rulesplit-decimal-lab.humanebead1024.chatgpt.sit
 
 [Engineering checks](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) covered 1,232,100 ordered pairs across six rules and offline browser paths at two widths. They establish software behavior within the tested scope.
 
-**Learner pilot** ? [Protocol prepared](EVALUATION.md). No learner results have been collected.
+**Learner pilot** — [Protocol prepared](EVALUATION.md). No learner results have been collected.
 
-**Worksheet study** ? [Method prepared](AUDIT.md). No public worksheets have been evaluated.
+**Worksheet study** — [Method prepared](AUDIT.md). No public worksheets have been evaluated.
 
 The [pilot plan](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) uses three short forms with 3–6 consenting learners. I will compare each person’s answers before, immediately after and one day later, then ask them to make an example without the bots. Separately, I plan to audit 10–15 public worksheets and include every eligible result, even when shortcuts score poorly.
 
