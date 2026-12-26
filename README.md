@@ -1,6 +1,6 @@
 # RuleSplit
 
-**Two robots got the right answer. Can you design a question that makes them disagree?**
+RuleSplit helps learners test their reasoning and teachers check whether a quiz can distinguish a shortcut from a sound rule.
 
 [Try RuleSplit](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Backup demo](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/TEACHERS.md) · [Pilot protocol](docs/EVALUATION.md)
 
@@ -8,13 +8,14 @@
 
 Zip and Pip both choose **0.62** over **0.4**. Zip counts decimal places. Pip compares place values. Change **0.62** to **0.32** and only Pip gets it right.
 
-> **Built for [ConstructEd 2026](https://constructed-2026.devpost.com/) · Beyond the right answer**
->
-> Scores can hold steady while understanding slips. Here, Zip gets full marks on the opening question just by counting digits. RuleSplit asks learners to expose that shortcut and teachers to check whether their quizzes would catch it.
->
-> **Understand and Diagnose** is the primary theme. **Explain and Explore** comes next, when learners prove their comparison with grids and a number line.
+Grades 5–6 are the core audience. Older learners revisiting place value are in scope too.
 
-**Who it’s for.** Grades 5–6 are the core audience. These shortcuts are documented into secondary school, so older learners revisiting place value are in scope too. In [Steinle and Stacey’s 1997 Melbourne sample](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5) of 2,517 students in Grades 5–10, about 13% tended to choose the longer decimal and another 13% the shorter. Those figures describe that historical sample only.
+## Why decimals first?
+
+In [Steinle and Stacey’s 1997 Melbourne study](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5), about 13% of the 2,517 students in Grades 5–10 tended to pick the longer decimal and another 13% the shorter. Those figures describe that historical sample only.
+Place value supports work with fractions, percentages and later algebra. These shortcuts can [persist into secondary school](https://www2.merga.net.au/documents/RP_Stacey_Steinle_1999.pdf) and go unnoticed when a quiz rewards them.
+
+These well-documented shortcuts are precise enough to model as robots following fixed rules. Learners design a question that splits the robots and prove the answer with equal-sized pieces. Teachers audit the quiz itself to find questions a shortcut can ace.
 
 [![RuleSplit lesson showing Zip and Pip both choosing 0.62 and the learner's editable tenths digit](docs/screenshots/start-1280.png)](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/)
 
@@ -111,6 +112,10 @@ node tools/summarize.js ../private/day-one.json ../private/next-day.json
 ```
 
 The [summary tool](tools/summarize.js) groups events by learner code, skips labelled samples and deduplicates repeated exports from the same session. Never commit real responses or consent forms.
+
+## What's next
+
+Future work includes a classroom pilot and exploring whether the same pattern could expose misconceptions about fractions, negative numbers and exponent rules. The current app covers decimals only.
 
 ## Project map
 
