@@ -1,6 +1,8 @@
 # RuleSplit pilot • facilitator copy
 
-**Status on 23 December 2026** — planned only. No learner data collected. Invite 3–6 volunteers aged roughly 9–16 who can read tenths and hundredths. Use a trusted adult facilitator and follow school rules. A learner who already compares decimals comfortably may still explain why a shortcut fails.
+**Status** — Engineering checks passed and this pilot is ready. No learner data has been collected, so there is no claim of learning gains.
+
+Grades 5–6 are the core audience. These shortcuts are documented into secondary school, so older learners revisiting place value are in scope too. Invite 3–6 volunteers aged roughly 9–16 who can read tenths and hundredths. Use a trusted adult facilitator and follow school rules. A learner who already compares decimals comfortably may still explain why a shortcut fails.
 
 ## Why include older learners?
 
@@ -8,11 +10,11 @@ The [1998 study, Tables 3–4 and Figure 1](https://www2.merga.net.au/documents/
 
 Use only the original RuleSplit checks. The [Melbourne test page](https://extranet.education.unimelb.edu.au/SME/TNMY/Decimals/Decimals/tests/comptest.htm) was inaccessible and its reuse terms remain unverified. If an adult later confirms permitted use, administer its official Quick Test separately using its own instructions, after day two. Keep its items out of the repo, app, video and reports. Never pool its results with RuleSplit.
 
-## This week
+## Proposed session schedule
 
-- Dec 23–24 • confirm facilitation and permission, prepare offline devices, assign random codes like L391. Practise on a separate session and clear it.
-- Dec 25–26 • meet individually for 20 minutes. Stop recruiting in time for the next-day visit.
-- Dec 26–27 • repeat a 3–5 minute check after roughly 24 hours. Record actual delay. Analyze before the feature freeze at 8 pm IST Dec 27.
+- **Before the visit** — confirm facilitation and permission, prepare offline devices and assign random codes like L391. Practise in a separate session and clear it.
+- **First visit** — meet individually for 20 minutes. Confirm a time for the next-day visit.
+- **Follow-up** — repeat a 3–5 minute check after roughly 24 hours. Record the actual delay. Analyze the paired results after follow-up.
 - If nobody consents, keep the results empty. A pilot is optional.
 
 ## Messages to adapt
