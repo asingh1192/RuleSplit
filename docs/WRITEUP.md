@@ -4,7 +4,9 @@
 
 Which number is greater, 0.4 or 0.62? Zip counts digits. Pip compares place values. [Both choose 0.62](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Give them one mark each and the difference between those rules disappears.
 
-RuleSplit is for learners comparing decimals in Grades 5–6 and for teachers who want to know what a quiz can reveal. [Steinle and Stacey, Tables 3 and 4](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5) report a 1997 Melbourne sample of 2,517 students in Grades 5–10. The researchers classified 329 students in a group tending to choose the longer decimal and another 329 in a group tending to choose the shorter one. Each group represented 13.1% of that historical sample. Those figures do not estimate prevalence in my classroom today.
+Grades 5–6 are the core audience. These shortcuts are documented into secondary school, so older learners revisiting place value are in scope too. Teachers can test whether their questions reveal the difference.
+
+[Steinle and Stacey, Tables 3–4 and Figure 1](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5) report a 1997 Melbourne sample of 2,517 students in Grades 5–10. The researchers classified 329 students in a group tending to choose the longer decimal and another 329 in a group tending to choose the shorter one. Each group represented 13.1% of that historical sample. Those figures do not estimate prevalence in a classroom today.
 
 [Longitudinal research](https://www2.merga.net.au/documents/RP_Stacey_Steinle_1999.pdf) found that some patterns persisted over a year. Even a familiar comparison such as [1.45 versus 1.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695764/) can tempt someone to treat the digits after the point as whole numbers.
 
@@ -28,12 +30,10 @@ The [JavaScript engine](https://rulesplit-decimal-lab.humanebead1024.chatgpt.sit
 
 ## Evaluation, limits and next steps
 
-[Engineering checks](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) covered 1,232,100 ordered pairs across six rules and offline browser paths at two widths. They establish software behavior within the tested scope.
-
-**Learner pilot** — [Protocol prepared](EVALUATION.md). No learner results have been collected.
+[Engineering checks](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) passed across 1,232,100 ordered pairs, six rules and two browser widths. The [pilot protocol](EVALUATION.md) is ready. I have collected no learner data, so I make no claim of learning gains.
 
 **Worksheet study** — [Method prepared](AUDIT.md). No public worksheets have been evaluated.
 
 The [pilot plan](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) uses three short forms with 3–6 consenting learners. I will compare each person’s answers before, immediately after and one day later, then ask them to make an example without the bots. Separately, I plan to audit 10–15 public worksheets and include every eligible result, even when shortcuts score poorly.
 
-The hardest design problem is distinguishing an inference from a label. Recognizing a reason is easier than producing it. A learner might guess or switch strategies. [Simulated slips](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) also show why Quick Check is only a screening aid. I would use disagreements to begin a conversation, review the wording with a teacher, and test retention with unfamiliar examples in a larger classroom pilot. No learning improvement has been established.
+The hardest design problem is distinguishing an inference from a label. Recognizing a reason is easier than producing it. A learner might guess or switch strategies. [Simulated slips](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) also show why Quick Check is only a screening aid. I would use disagreements to begin a conversation, review the wording with a teacher, and test retention with unfamiliar examples in a larger classroom pilot.
