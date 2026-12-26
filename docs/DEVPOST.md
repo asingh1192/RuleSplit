@@ -34,4 +34,4 @@ In **Try a sample → Sample score reveal**, the invented responses earn **8/8 o
 
 - **Classroom pilot.** Start with [3–6 consenting learners](https://github.com/asingh1192/RuleSplit/blob/main/docs/EVALUATION.md). Compare each learner’s answers before, immediately after and a day later. Ask for a new example without hints. Review the wording with a teacher before a larger classroom pilot.
 - **Worksheet audit.** No public worksheets have been evaluated yet. I plan to [audit 10–15 worksheets](https://github.com/asingh1192/RuleSplit/blob/main/docs/AUDIT.md) and publish every eligible result, including quizzes where the shortcuts fail.
-- **Beyond this release.** After evaluating the decimal lesson, I would explore whether the same rule engine could test fraction misconceptions. The current prototype covers decimals only.
+- **Beyond this release.** After evaluating the decimal lesson, I would explore whether the same rule engine could reveal misconceptions about fractions, negative numbers and exponent rules. The current prototype covers decimals only.
