@@ -1,5 +1,7 @@
 # RuleSplit
 
+**Two robots got the right answer. Can you design a question that makes them disagree?**
+
 RuleSplit helps learners test their reasoning and teachers check whether a quiz can distinguish a shortcut from a sound rule.
 
 [Try RuleSplit](https://asingh1192.github.io/RuleSplit/) · [Mirror 1](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Mirror 2](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/TEACHERS.md) · [Pilot protocol](docs/EVALUATION.md)
