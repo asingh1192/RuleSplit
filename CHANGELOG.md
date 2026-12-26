@@ -1,4 +1,15 @@
-# RuleSplit • changes on 23 December 2026
+# RuleSplit changelog
+
+## 27 December 2026 · ConstructEd submission preparation
+
+- **First impression.** The README now connects Zip’s full mark to ConstructEd’s premise, gives the historical Melbourne sample and shows the invented worksheet audit. Grades 5–6 remain the core audience, with older learners revisiting place value included.
+- **Teaching and evaluation.** A ten-minute classroom guide is separate from the supervised pilot. Relative session timing replaces old calendar dates. Consent and assent text are unchanged. Engineering checks and planned studies are distinguished throughout.
+- **Submission.** The Devpost draft uses six form fields and keeps the research links and Codex disclosure. Fractions are a future question only. No learner or public worksheet results have been collected.
+- **Interaction.** Prediction buttons start equally weighted and reset when a digit is chosen. The lesson ends with Check, while Transfer remains in the navigation. Results and the footer shortcuts now follow their respective control styles.
+- **Verification.** Browser tests check the prediction state, lesson labels and controls. The 12 refreshed screenshots show the current UI at desktop and phone widths, including a labelled sample score.
+- **Hosting.** A GitHub Actions workflow publishes only `site/dist/` on pushes to `main` after Pages is configured for Actions. The two ChatGPT Sites links remain available pending confirmation of the Pages URL.
+
+## 23 December 2026 · Decimal lab and evaluation tools
 
 The original static site and Git history were backed up before editing. The numeric engine now supports three decimal places. The original two-place arithmetic audit remains available from Evidence.
 
@@ -13,7 +24,7 @@ The original static site and Git history were backed up before editing. The nume
 9. **Access.** Native controls, focus styles, status feedback, printed labels, reduced motion, typed alternatives to sliders and two tested viewport sizes. An offline copy and a secondary hostname support demos.
 10. **Scope.** The shared rules are data-driven. Fractions were deferred to protect decimal validation and pilot time.
 
-## Reproduction
+### Reproduction
 
 - `node tests/rules.cjs` runs the retained original two-place engine checks.
 - `node tests/engine.cjs` exercises scoring, rule predictions, repairs, hand-scored worksheets, probe separation, form balance and simulation.

@@ -2,13 +2,23 @@
 
 **Two robots got the right answer. Can you design a question that makes them disagree?**
 
-[Try RuleSplit](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Backup demo](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/EVALUATION.md)
+[Try RuleSplit](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Backup demo](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/TEACHERS.md) · [Pilot protocol](docs/EVALUATION.md)
 
-Zip and Pip both choose **0.62** over **0.4**. Zip picks the number with more decimal places. Pip compares place values. A quiz gives both robots full marks. Change one digit and the difference becomes visible.
+<!-- TODO: After the owner confirms the GitHub Pages deployment is live, make the verified URL the primary demo link here and in the lesson links. Keep both ChatGPT Sites links as mirrors. -->
+
+Zip and Pip both choose **0.62** over **0.4**. Zip counts decimal places. Pip compares place values. Change **0.62** to **0.32** and only Pip gets it right.
+
+> **Built for [ConstructEd 2026](https://constructed-2026.devpost.com/) · Beyond the right answer**
+>
+> Scores can hold steady while understanding slips. Here, Zip gets full marks on the opening question just by counting digits. RuleSplit asks learners to expose that shortcut and teachers to check whether their quizzes would catch it.
+>
+> **Understand and Diagnose** is the primary theme. **Explain and Explore** comes next, when learners prove their comparison with grids and a number line.
+
+**Who it’s for.** Grades 5–6 are the core audience. These shortcuts are documented into secondary school, so older learners revisiting place value are in scope too. In [Steinle and Stacey’s 1997 Melbourne sample](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5) of 2,517 students in Grades 5–10, about 13% tended to choose the longer decimal and another 13% the shorter. Those figures describe that historical sample only.
 
 [![RuleSplit lesson showing Zip and Pip both choosing 0.62 and the learner's editable tenths digit](docs/screenshots/start-1280.png)](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/)
 
-RuleSplit is a browser-based decimal lab for Grades 5–6 and anyone revisiting place value. Learners build counterexamples and prove their choices. Teachers can check which shortcuts would slip through a worksheet. The app runs without an account, a backend or an API key.
+RuleSplit runs in a browser without an account, a backend or an API key.
 
 ## Try it in one minute
 
@@ -46,7 +56,9 @@ Open **Quiz audit** and select **Load invented quiz**, or paste one pair per lin
 
 All four robots compare whole parts first. **Zip** prefers more decimal places. **Mox** prefers fewer. Both fall back to place value on equal lengths. **Nub** reads the fractional digits as an integer, so 0.09 and 0.9 tie for Nub. **Pip** uses place value. If all four agree, that item alone cannot distinguish these strategies.
 
-[See the teacher view](docs/screenshots/audit-1280.png) · [Read the worksheet study method](docs/AUDIT.md)
+![Quiz audit showing robot scores, highlighted rows where all four agree and suggested replacement pairs for an invented quiz](docs/screenshots/audit-1280.png)
+
+[Read the worksheet study method](docs/AUDIT.md)
 
 ## Run locally
 
@@ -61,7 +73,7 @@ Open [site/dist/index.html](site/dist/index.html) from the cloned folder in a br
 python -m http.server 8080 --bind 127.0.0.1 --directory site/dist
 ```
 
-For static hosting, publish the contents of `site/dist/` with `index.html` at the root. Both hosted demos use ChatGPT Sites. The local copy works fully offline.
+For static hosting, publish the contents of `site/dist/` with `index.html` at the root. The [Pages workflow](.github/workflows/pages.yml) publishes that folder on pushes to `main` once **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. The two demo links above use ChatGPT Sites. The local copy works fully offline.
 
 ## Test and inspect
 
@@ -84,11 +96,13 @@ node tests/browser.cjs --live
 node tests/browser.cjs --mirror
 ```
 
-The `--shots` option writes fresh PNGs to the project root. The two hosted checks require internet access for the initial load.
+The `--shots` option refreshes the PNGs in [docs/screenshots](docs/screenshots/). The two hosted checks require internet access for the initial load.
 
 ## Evidence and privacy
 
-The understanding score counts correct choices paired with a valid selected reason. Choosing a reason tests recognition. A learner may guess, change strategies or explain a different way aloud. Quick Check is a screening aid. **No learner gains or public worksheet results have been measured.** The [evaluation guide](docs/EVALUATION.md) reports simulation results and gives a separate protocol for real sessions.
+**Engineering checks passed and the pilot is ready.** No learner data has been collected, so we make no claim of learning gains. The [public worksheet study](docs/AUDIT.md) is also pending.
+
+The understanding score counts correct choices paired with a valid selected reason. Choosing a reason tests recognition. A learner may guess, change strategies or explain a different way aloud. Quick Check is a screening aid. The [pilot protocol](docs/EVALUATION.md) reports simulation results separately.
 
 For a supervised session, assign a random code such as `L391` under **Results**. Copy the JSON before leaving the tab. Save it outside the repository, reuse the code for follow-up and clear the session between learners. The app keeps responses in memory and has no analytics or automatic uploads. For a fully disconnected session, use the local files.
 
