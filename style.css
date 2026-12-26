@@ -11,7 +11,6 @@ button:active{transform:translateY(2px)}
 :focus-visible{outline:3px solid #ab3e76;outline-offset:4px}
 nav{gap:6px}
 nav button{font-size:.96rem;background:none;border:0;padding:10px 15px}
-#sample{background:#e1e6fd;color:#3539ae}
 main{max-width:896px;padding:0 20px;margin:0 auto;text-align:center}
 ol{padding:0;margin:10px auto 24px;list-style:none;max-width:620px;gap:8px}
 li{flex:1;color:#52618a;font-size:.94rem;padding:8px 0;border-top:5px solid #d7def6}

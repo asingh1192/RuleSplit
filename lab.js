@@ -24,7 +24,7 @@ function enter(name,demo=false){
   record('start')
 }
 function page(title,description,body,step=-1){
-  $('#track').innerHTML=(sample?'<p>Sample only · excluded from summaries</p>':'')+(step<0?'':'<ol aria-label="Lesson progress">'+['Experiment','Proof','Repair','Transfer'].map((t,i)=>'<li '+(i===step?'aria-current="step"':i<step?'class="done"':'')+'>'+t+'</li>').join('')+'</ol>')
+  $('#track').innerHTML=(sample?'<p>Sample only · excluded from summaries</p>':'')+(step<0?'':'<ol aria-label="Lesson progress">'+['Experiment','Proof','Repair','Check'].map((t,i)=>'<li '+(i===step?'aria-current="step"':i<step?'class="done"':'')+'>'+t+'</li>').join('')+'</ol>')
   app.innerHTML='<h1 id="title" tabindex="-1">'+title+'</h1><p>'+description+'</p>'+body
   $('#title').focus({preventScroll:true})
   window.scrollTo(0,0)
@@ -87,11 +87,19 @@ function round(short){
     page('Make the bots disagree.',short?'Mox bets on fewer decimal places. Can you break that shortcut too?':'Both picked the bigger decimal. Change one digit to expose a bad rule.',
       '<div class="board">'+duo([a,original],short,true)+'<div class="work"><h2>Change the yellow digit</h2><div class="row"><span class="number">'+a+'</span><span class="vs">vs</span><span class="number">0.<span class="mark" aria-label="Tenths digit">'+digit+'</span>'+original[3]+'</span></div>'+
       '<div class="digits" role="group" aria-label="Choose the tenths digit">'+Array.from({length:10},(_,i)=>'<button aria-pressed="'+(i===digit)+'">'+i+'</button>').join('')+'</div>'+
-      buttons(btn('agree','I predict they AGREE')+btn('split','I predict they DISAGREE',true))+feedback+'<p class="note" id="attempts">Attempts so far · '+attempts+'</p>'+btn('hint','Hint 1 of 3')+'<div id="clue" role="status"></div></div></div>',0)
+      '<div class="predictions" role="group" aria-label="Predict the robots’ answers">'+
+      btn('agree','I predict they AGREE')+btn('split','I predict they DISAGREE')+'</div>'+
+      feedback+'<p class="note" id="attempts">Attempts so far · '+attempts+'</p>'+btn('hint','Hint 1 of 3')+'<div id="clue" role="status"></div></div></div>',0)
+    function markPrediction(choice){
+      $('#agree').setAttribute('aria-pressed',choice==='agree')
+      $('#split').setAttribute('aria-pressed',choice==='split')
+    }
+    markPrediction(null)
     const digits=document.querySelectorAll('.digits button')
     digits.forEach((b,i)=>b.onclick=()=>{
       digit=i;$('.mark').textContent=i
       digits.forEach((el,j)=>el.setAttribute('aria-pressed',j===digit))
+      markPrediction(null)
       say('')
     })
     bind('hint',()=>{
@@ -102,6 +110,7 @@ function round(short){
       $('#hint').disabled=hints===3
     })
     function predict(disagree){
+      markPrediction(disagree?'split':'agree')
       attempts++
       const p=pair(),split=E.decide(rule,...p)!==truth(p),correct=split===disagree
       record('prediction',{rule,pair:p,disagree,split,correct,attempts,hints})
@@ -111,7 +120,8 @@ function round(short){
         $('#attempts').textContent='Attempts so far · '+attempts
         return
       }
-      page('The rules split.',result+'Attempt '+attempts+' · Which rule can you prove?',
+      const prediction=disagree?'DISAGREE':'AGREE'
+      page('The rules split.','You predicted <strong>'+prediction+'</strong>. '+result+'Attempt '+attempts+' · Which rule can you prove?',
         '<div class="board">'+duo(p,short)+'<div class="work">'+read(p)+btn('prove','Build the proof',true)+'</div></div>',0)
       bind('prove',()=>proof(p,short?'repair':'second'))
     }

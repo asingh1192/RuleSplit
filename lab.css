@@ -1,10 +1,14 @@
 header{max-width:1170px;gap:15px;flex-wrap:wrap}
 nav{flex-wrap:wrap;gap:0}nav button{padding:9px 12px}
 nav [aria-current]{background:#dee6ff;color:#2729a0}
-#results{background:#172655;color:white;border-radius:24px;padding-inline:18px}
+.predictions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:510px;margin:auto}
+.predictions button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+@media(max-width:570px){.predictions{grid-template-columns:1fr;max-width:300px;gap:8px}}
 main{max-width:950px}h1{font-size:clamp(2rem,4.6vw,3.15rem)}
-footer{max-width:970px;gap:6px;flex-wrap:wrap}footer button,footer a,#clear{border:none;background:none;font-size:.94rem;color:#3d4b77;font-weight:bold;padding:7px}
-#sample{padding-inline:14px}
+footer{max-width:970px;gap:8px;flex-wrap:wrap;justify-content:center}
+footer button,footer a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:white;border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:#303b78;font-size:.94rem;font-weight:bold;text-decoration:none}
+footer button:hover,footer a:hover{color:var(--blue);border-color:var(--blue);background:#e9edff}
+#clear{border:none;background:none;font-size:.94rem;color:#3d4b77;padding:7px}
 ol{max-width:580px;margin-bottom:17px}
 .board{margin:14px auto 18px}.work{padding:20px 24px}
 .robot svg{max-width:95px}.duo{padding:22px 24px}
@@ -53,11 +57,10 @@ input[type=range]{width:100%;padding:0;accent-color:#353ab4;min-height:38px;disp
 #history{max-height:280px;overflow:auto}
 #out:focus,#title:focus{outline:none}
 @media(max-width:840px){
-header{justify-content:center;gap:7px}nav{justify-content:center}nav button,#results{font-size:.92rem;padding:6px 8px}
+header{justify-content:center;gap:7px}nav{justify-content:center}nav button{font-size:.92rem;padding:6px 8px}
 header{padding:10px}.work{padding:16px 12px}.duo{padding:12px 8px}
 .columns{grid-template-columns:1fr}
 .actions button{padding:10px 12px}
-footer{justify-content:center}
 .scores{gap:8px}.scores div{padding:8px}
 th,td{padding:7px}table{font-size:.9rem}.wrap{border-right:1px solid #d4dbef}
 }
