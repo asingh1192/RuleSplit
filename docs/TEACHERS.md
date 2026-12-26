@@ -2,7 +2,7 @@
 
 **Goal** — Help learners explain why 0.4 is greater than 0.32 even though 0.32 has more digits. Grades 5–6 are the core audience. [Research documents these shortcuts into secondary school](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5), so older learners revisiting place value are in scope too.
 
-Open [RuleSplit](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) on a shared screen. For an offline lesson, open `site/dist/index.html`. No accounts or learner codes are needed.
+Open [RuleSplit](https://asingh1192.github.io/RuleSplit/) on a shared screen. For an offline lesson, open `site/dist/index.html`. No accounts or learner codes are needed.
 
 ## Minutes 0–2 · See what the quiz misses
 

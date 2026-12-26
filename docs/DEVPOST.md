@@ -1,6 +1,6 @@
 ## Inspiration
 
-[ConstructEd 2026](https://constructed-2026.devpost.com/) asks what happens when grades hold steady while understanding slips. [Try one question](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) with two robots. Which is greater, **0.4 or 0.62**? Both get full marks. Pip compares place values. Zip counts decimal places.
+[ConstructEd 2026](https://constructed-2026.devpost.com/) asks what happens when grades hold steady while understanding slips. [Try one question](https://asingh1192.github.io/RuleSplit/) with two robots. Which is greater, **0.4 or 0.62**? Both get full marks. Pip compares place values. Zip counts decimal places.
 
 I built RuleSplit to make that gap visible and give learners a way to repair the faulty rule. The diagnostic question is **“Can you change one digit to make the robots disagree?”** I chose decimals because the shortcuts are precise enough to program and test. That let me follow one misconception all the way from a correct answer to a counterexample, a proof and a revised rule.
 
@@ -16,9 +16,9 @@ The [Decimal Comparison Test](https://www2.merga.net.au/documents/RP_Steinle_Sta
 
 ## How I built it
 
-I used HTML, CSS, SVG and JavaScript. The [rule engine](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/engine.js) preserves trailing zeros so the robots can see that 0.4 and 0.40 look different. It compares integer thousandths to establish that they have the same value.
+I used HTML, CSS, SVG and JavaScript. The [rule engine](https://asingh1192.github.io/RuleSplit/engine.js) preserves trailing zeros so the robots can see that 0.4 and 0.40 look different. It compares integer thousandths to establish that they have the same value.
 
-The [activity](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/lab.js) runs locally and keeps responses in memory unless a facilitator copies them. OpenAI Codex assisted with research, design, implementation, testing and writing. The robots follow explicit rules without runtime AI.
+The [activity](https://asingh1192.github.io/RuleSplit/lab.js) runs locally and keeps responses in memory unless a facilitator copies them. OpenAI Codex assisted with research, design, implementation, testing and writing. The robots follow explicit rules without runtime AI.
 
 ## Challenges
 
@@ -28,7 +28,7 @@ A learner can find a split by clicking around. That is why the lesson asks for a
 
 In **Try a sample → Sample score reveal**, the invented responses earn **8/8 on the quiz and 5/8 for understanding**. Three chosen shortcuts happened to work. For each one, the app shows a pair where it fails. The gap matters for teachers too. If every rule gives the same answer, that question cannot tell the rules apart.
 
-[Engineering checks](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/audit.html) passed across 1,232,100 ordered pairs, six rules and two browser widths. The evaluation is ready, but I have collected no learner data and make no claim of learning gains.
+[Engineering checks](https://asingh1192.github.io/RuleSplit/audit.html) passed across 1,232,100 ordered pairs, six rules and two browser widths. The evaluation is ready, but I have collected no learner data and make no claim of learning gains.
 
 ## What's next
 

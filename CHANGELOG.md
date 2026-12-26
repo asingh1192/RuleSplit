@@ -7,7 +7,7 @@
 - **Submission.** The Devpost draft uses six form fields and keeps the research links and Codex disclosure. Fractions are a future question only. No learner or public worksheet results have been collected.
 - **Interaction.** Prediction buttons start equally weighted and reset when a digit is chosen. The lesson ends with Check, while Transfer remains in the navigation. Results and the footer shortcuts now follow their respective control styles.
 - **Verification.** Browser tests check the prediction state, lesson labels and controls. The 12 refreshed screenshots show the current UI at desktop and phone widths, including a labelled sample score.
-- **Hosting.** A GitHub Actions workflow publishes only `site/dist/` on pushes to `main` after Pages is configured for Actions. The two ChatGPT Sites links remain available pending confirmation of the Pages URL.
+- **Hosting.** GitHub Pages is the primary demo. The workflow publishes only `site/dist/` on pushes to `main`. Both ChatGPT Sites demos remain available as mirrors.
 
 ## 23 December 2026 · Decimal lab and evaluation tools
 

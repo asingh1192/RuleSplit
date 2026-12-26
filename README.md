@@ -2,9 +2,7 @@
 
 RuleSplit helps learners test their reasoning and teachers check whether a quiz can distinguish a shortcut from a sound rule.
 
-[Try RuleSplit](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Backup demo](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/TEACHERS.md) · [Pilot protocol](docs/EVALUATION.md)
-
-<!-- TODO: After the owner confirms the GitHub Pages deployment is live, make the verified URL the primary demo link here and in the lesson links. Keep both ChatGPT Sites links as mirrors. -->
+[Try RuleSplit](https://asingh1192.github.io/RuleSplit/) · [Mirror 1](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/) · [Mirror 2](https://rulesplit-backup-lab.humanebead1024.chatgpt.site/) · [Project story](docs/WRITEUP.md) · [Teacher guide](docs/TEACHERS.md) · [Pilot protocol](docs/EVALUATION.md)
 
 Zip and Pip both choose **0.62** over **0.4**. Zip counts decimal places. Pip compares place values. Change **0.62** to **0.32** and only Pip gets it right.
 
@@ -17,13 +15,13 @@ Place value supports work with fractions, percentages and later algebra. These s
 
 These well-documented shortcuts are precise enough to model as robots following fixed rules. Learners design a question that splits the robots and prove the answer with equal-sized pieces. Teachers audit the quiz itself to find questions a shortcut can ace.
 
-[![RuleSplit lesson showing Zip and Pip both choosing 0.62 and the learner's editable tenths digit](docs/screenshots/start-1280.png)](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/)
+[![RuleSplit lesson showing Zip and Pip both choosing 0.62 and the learner's editable tenths digit](docs/screenshots/start-1280.png)](https://asingh1192.github.io/RuleSplit/)
 
 RuleSplit runs in a browser without an account, a backend or an API key.
 
 ## Try it in one minute
 
-1. Open the [lesson](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Choose **3** to change **0.62** into **0.32**, then predict **DISAGREE**.
+1. Open the [lesson](https://asingh1192.github.io/RuleSplit/). Choose **3** to change **0.62** into **0.32**, then predict **DISAGREE**.
 2. Add a trailing zero to **0.4**. Count **40** and **32** hundredths, place both markers and choose the greater amount.
 3. Try the opposite shortcut with Mox. Then **Repair Zip** by choosing a rule and inspecting its eight test cases.
 
@@ -74,7 +72,7 @@ Open [site/dist/index.html](site/dist/index.html) from the cloned folder in a br
 python -m http.server 8080 --bind 127.0.0.1 --directory site/dist
 ```
 
-For static hosting, publish the contents of `site/dist/` with `index.html` at the root. The [Pages workflow](.github/workflows/pages.yml) publishes that folder on pushes to `main` once **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. The two demo links above use ChatGPT Sites. The local copy works fully offline.
+For static hosting, publish the contents of `site/dist/` with `index.html` at the root. GitHub Pages hosts the primary demo, with two mirrors on ChatGPT Sites. On every push to `main`, the [Pages workflow](.github/workflows/pages.yml) publishes `site/dist/`. The local copy works fully offline.
 
 ## Test and inspect
 
