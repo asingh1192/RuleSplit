@@ -2,9 +2,11 @@
 
 ## The problem and why it matters
 
-Which number is greater, 0.4 or 0.62? Zip counts digits. Pip compares place values. [Both choose 0.62](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Give them one mark each and the difference between those rules disappears.
+RuleSplit demonstrates a method for diagnosing misconceptions. Model a shortcut as a robot, then ask a learner to design a question that exposes where the shortcut fails. Teachers can run the same rule against a quiz to find out which questions would reveal the mistake.
 
-Grades 5–6 are the core audience. These shortcuts are documented into secondary school, so older learners revisiting place value are in scope too. Teachers can test whether their questions reveal the difference.
+I chose decimal comparison because I could test each rule exactly and let learners check the result with equal-sized pieces. Take **0.4 and 0.62**. Zip counts decimal places. Pip compares place values. [Both choose 0.62](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Give them one mark each and the difference between those rules disappears.
+
+Grades 5–6 are the core audience. Older learners revisiting place value are in scope too. Place value supports work with fractions, percentages and later algebra, and these shortcuts are documented into secondary school.
 
 [Steinle and Stacey, Tables 3–4 and Figure 1](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf#page=5) report a 1997 Melbourne sample of 2,517 students in Grades 5–10. The researchers classified 329 students in a group tending to choose the longer decimal and another 329 in a group tending to choose the shorter one. Each group represented 13.1% of that historical sample. Those figures do not estimate prevalence in a classroom today.
 
@@ -12,7 +14,7 @@ Grades 5–6 are the core audience. These shortcuts are documented into secondar
 
 ## The idea and what already exists
 
-I want learners to become the people who design the test. [Change the 6 to a 3](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Zip still prefers the longer number, 0.32. Pip chooses 0.4. Now the learner has a reason to show what four tenths means.
+[Change the 6 to a 3](https://rulesplit-decimal-lab.humanebead1024.chatgpt.site/). Zip still prefers the longer decimal, 0.32. Pip chooses 0.4. The learner can now show why four tenths beat thirty-two hundredths and test a replacement rule.
 
 There is substantial prior art. The [Decimal Comparison Test research](https://www2.merga.net.au/documents/RP_Steinle_Stacey_1998.pdf) uses contrasting pairs to reveal patterns. Melbourne’s [Hidden Numbers](https://extranet.education.unimelb.edu.au/SME/TNMY/Decimals/Decimals/teaching/software/hiddnum.htm) already challenges digit-count shortcuts. [NanoRoboMath](https://link.springer.com/article/10.1007/s10649-021-10120-6) uses a robot game for rational numbers. [Swan’s work on conflicting examples](https://www.cs.cmu.edu/~bmclaren/projects/DecimalPoint/literature.html) and [Betty’s Brain](https://aaalab.stanford.edu/papers/Protege_Effect_Teachable_Agents.pdf) precede this project.
 
